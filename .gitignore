@@ -1,0 +1,12 @@
+# Local database & uploaded receipt images
+grocery.db
+grocery.db-*
+uploads/
+
+# Dependencies & logs
+node_modules/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

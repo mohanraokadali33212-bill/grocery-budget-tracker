@@ -1,0 +1,14 @@
+{
+  "name": "grocery-budget-manager",
+  "version": "1.0.0",
+  "description": "Local-first Grocery Budget, Shopping Trip, Expense, and Pantry Manager with Node.js and SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}
